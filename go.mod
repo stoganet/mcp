@@ -1,17 +1,17 @@
 module github.com/Stoganet/mcp
 
-go 1.26.3
+go 1.27.0
 
 require (
-	github.com/autobrr/go-qbittorrent v1.19.0
-	github.com/mark3labs/mcp-go v1.7.0
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
-	golift.io/starr v1.4.1
+	github.com/autobrr/go-qbittorrent v1.20.0
+	github.com/mark3labs/mcp-go v1.10.0
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
+	golift.io/starr v1.5.0
 )
 
 require (
-	github.com/Masterminds/semver v1.5.0 // indirect
+	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/Microsoft/go-winio v0.6.2 // indirect
 	github.com/avast/retry-go v3.0.0+incompatible // indirect
 	github.com/containerd/errdefs v1.0.0 // indirect
@@ -37,8 +37,9 @@ require (
 	go.opentelemetry.io/otel/metric v1.35.0 // indirect
 	go.opentelemetry.io/otel/trace v1.35.0 // indirect
 	golang.org/x/exp v0.0.0-20251113190631-e25ba8c21ef6 // indirect
-	golang.org/x/net v0.58.0 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 )
